@@ -24,8 +24,7 @@
 * RNF 05 - Suportar redes de hotéis de diferentes tamanhos, com variações na quantidade de elevadores e andares  
 * RNF 06 - Garantir alta disponibilidade do sistema  
 * RNF 07 - Implementar mecanismos de tolerância a falhas para evitar paradas inesperadas  
-* RNF 08 - Interface intuitiva para os operadores na Sala de Comando  
-* RNF 09 - Simplicidade na interação dos usuários com botoeiras e painéis  
+* RNF 08 - Implementar interface intuitiva para os operadores na Sala de Comando  
 
 ## Regras de Negócio
 * RN 01 - Apenas usuários Master podem cadastrar, alterar ou excluir outros usuários e modificar os níveis de acesso no sistema  
